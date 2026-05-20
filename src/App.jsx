@@ -1,0 +1,15 @@
+import './App.css';
+import SearchBar from './components/SearchBar/SearchBar';
+import SearchResults from './components/SearchResults/SearchResults';
+
+function App() {
+  return (
+    <div className='App'>
+      <h1>Search</h1>
+      <SearchBar />
+      <SearchResults />
+    </div>
+  );
+}
+
+export default App;
