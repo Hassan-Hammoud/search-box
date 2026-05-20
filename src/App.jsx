@@ -6,8 +6,10 @@ function App() {
   return (
     <div className='App'>
       <h1>Search</h1>
-      <SearchBar />
-      <SearchResults />
+      <div className='container'>
+        <SearchBar />
+        <SearchResults />
+      </div>
     </div>
   );
 }
